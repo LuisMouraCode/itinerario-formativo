@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piauí sem Fogo | Prevenção de Queimadas</title>
+  <meta name="description" content="Informação prática para prevenir queimadas no Piauí, proteger o Cerrado e a Caatinga e saber a quem recorrer em caso de fogo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Piauí sem Fogo, voltar ao início">
+        <svg class="brand-mark" viewBox="0 0 32 32" role="img" aria-label="Símbolo de uma chama sobre o solo">
+          <path d="M16 3c1 5 6 7 6 13a6 6 0 0 1-12 0c0-3 2-4 3-6 1 2 2 2 3 1-1-3 0-5 0-8z" fill="currentColor"/>
+          <rect x="4" y="25" width="24" height="3" rx="1.5" fill="currentColor"/>
+        </svg>
+        <span>Piauí sem Fogo</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menu">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+      <nav class="main-nav" id="main-menu" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#why">Por que importa</a></li>
+          <li><a href="#prevention">Como prevenir</a></li>
+          <li><a href="#habits">Sua atitude</a></li>
+          <li><a class="btn btn-alert btn-small" href="#emergency">Emergência / Denunciar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text" data-reveal>
+          <p class="eyebrow">Cerrado e Caatinga piauienses</p>
+          <h1 id="hero-title">Proteger o Piauí começa antes da primeira faísca.</h1>
+          <p class="lead">
+            Do sul cerradeiro ao semiárido do sudeste, a vegetação seca do estado queima rápido.
+            Quase todo incêndio nasce de uma ação humana, e quase todo incêndio pode ser evitado.
+          </p>
+          <div class="season-card" aria-live="polite">
+            <p class="season-title">Período crítico: <strong>B-R-O Bró</strong></p>
+            <ul class="season-months" aria-label="Meses de maior risco">
+              <li data-month="8">Setembro</li>
+              <li data-month="9">Outubro</li>
+              <li data-month="10">Novembro</li>
+              <li data-month="11">Dezembro</li>
+            </ul>
+            <p class="season-status" id="season-status"></p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#prevention">Ver como prevenir</a>
+            <a class="btn btn-ghost" href="#habits">Testar minha atitude</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 480 420" focusable="false">
+            <circle cx="350" cy="110" r="62" fill="#E7C9A0"/>
+            <path d="M0 300 C80 240 150 270 230 235 C320 195 400 240 480 205 V420 H0 Z" fill="#C9A06B"/>
+            <path d="M0 340 C90 295 170 330 260 295 C350 262 420 300 480 275 V420 H0 Z" fill="#8C6A3F"/>
+            <path d="M0 385 C100 350 190 380 290 352 C380 328 440 355 480 340 V420 H0 Z" fill="#5B6B3A"/>
+            <g fill="#3F4A27">
+              <path d="M90 352 v-46 M90 330 l-14 -14 M90 322 l14 -14" stroke="#3F4A27" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <path d="M210 360 v-34 M210 344 l-10 -10 M210 338 l10 -10" stroke="#3F4A27" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <path d="M370 350 v-52 M370 326 l-16 -16 M370 316 l16 -16" stroke="#3F4A27" stroke-width="4" stroke-linecap="round" fill="none"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Por que o Piauí precisa de atenção</p>
+          <h2 id="why-title">O fogo não fica só na mata. Ele chega à cidade, ao pulmão e à mesa.</h2>
+        </header>
+
+        <div class="card-grid">
+          <article class="info-card" data-reveal>
+            <h3>Biodiversidade em risco</h3>
+            <p>
+              Cerrado e Caatinga abrigam espécies que existem só no Brasil. O fogo destrói abrigos, ninhos e alimento,
+              e a vegetação nativa leva muitos anos para se recompor.
+            </p>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <h3>Ar mais pesado nas cidades</h3>
+            <p>
+              A fumaça viaja. Queimadas no campo e em terrenos baldios pioram a qualidade do ar em Teresina e em cidades
+              do interior, justamente quando o tempo está seco e a umidade, baixa.
+            </p>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <h3>Saúde respiratória</h3>
+            <p>
+              Fumaça agrava asma, bronquite e alergias. Crianças, idosos e gestantes sentem primeiro, com tosse, falta de ar
+              e irritação nos olhos.
+            </p>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <h3>Solo, água e produção</h3>
+            <p>
+              O fogo empobrece o solo, expõe a terra à erosão e pode atingir pastos, lavouras e cercas.
+              Prevenir costa menos do que recuperar.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="prevention" aria-labelledby="prevention-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Guia prático</p>
+          <h2 id="prevention-title">Cada lugar tem seus cuidados.</h2>
+          <p class="section-intro">Escolha onde você está e veja o que fazer e o que evitar.</p>
+        </header>
+
+        <div class="tabs" data-reveal>
+          <div class="tab-list" role="tablist" aria-label="Tipo de área">
+            <button class="tab" role="tab" id="tab-urban" aria-selected="true" aria-controls="panel-urban" type="button">Área urbana</button>
+            <button class="tab" role="tab" id="tab-rural" aria-selected="false" aria-controls="panel-rural" tabindex="-1" type="button">Área rural</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-urban" aria-labelledby="tab-urban">
+            <ul class="tip-list">
+              <li class="tip">
+                <h3>Não queime lixo doméstico</h3>
+                <p>Queimar lixo no quintal ou na calçada gera fumaça tóxica e pode se espalhar para terrenos vizinhos. Use a coleta regular.</p>
+              </li>
+              <li class="tip">
+                <h3>Folhas secas não são combustível</h3>
+                <p>Varra e destine ao descarte adequado ou à compostagem. Fogo em folhas e podas foge do controle com facilidade.</p>
+              </li>
+              <li class="tip">
+                <h3>Cuidado com terrenos baldios</h3>
+                <p>Mato seco acumulado pega fogo rápido. Se for dono do terreno, mantenha-o limpo. Se não for, avise a prefeitura.</p>
+              </li>
+              <li class="tip">
+                <h3>Bitucas e balões</h3>
+                <p>Nunca jogue bituca em vegetação ou pela janela do carro. Balões e fogos são risco extra no período seco.</p>
+              </li>
+              <li class="tip">
+                <h3>Viu fogo? Ligue na hora</h3>
+                <p>Não tente apagar chamas grandes sozinho. Afaste-se e acione o Corpo de Bombeiros pelo 193.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-rural" aria-labelledby="tab-rural" hidden>
+            <ul class="tip-list">
+              <li class="tip">
+                <h3>Faça aceiros</h3>
+                <p>Aceiro é uma faixa de terra limpa, sem vegetação, ao redor da propriedade, das cercas e das estradas. Ele segura o fogo que vem de fora.</p>
+              </li>
+              <li class="tip">
+                <h3>Prefira o manejo sem fogo</h3>
+                <p>Cobertura morta, rotação de culturas e roçagem mecânica ou manual reduzem a necessidade de queimar e preservam o solo.</p>
+              </li>
+              <li class="tip">
+                <h3>Queima controlada exige autorização</h3>
+                <p>Em muitos casos, é preciso licença do órgão ambiental. Consulte antes e avise os vizinhos.</p>
+              </li>
+              <li class="tip">
+                <h3>Fogueiras e bitucas</h3>
+                <p>Se acender fogo, vigie o tempo todo e apague com água até não restar brasa. Bituca nunca vai para o mato.</p>
+              </li>
+              <li class="tip">
+                <h3>Combine com a vizinhança</h3>
+                <p>Fogo de uma propriedade atinge a do lado. Combine vigilância, telefones e quem aciona quem em caso de incêndio.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="habits" aria-labelledby="habits-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Sua atitude previne?</p>
+          <h2 id="habits-title">Marque o que combina com você.</h2>
+          <p class="section-intro">Não existe resposta certa para o seu dia a dia, só pontos para melhorar. O resultado aparece na hora.</p>
+        </header>
+
+        <div class="checklist-layout" data-reveal>
+          <form class="checklist" id="habit-form" aria-describedby="result-title">
+            <fieldset id="habit-fieldset">
+              <legend class="visually-hidden">Hábitos relacionados ao uso do fogo</legend>
+            </fieldset>
+            <button class="btn btn-ghost" type="reset">Limpar marcações</button>
+          </form>
+
+          <aside class="result" id="habit-result" aria-live="polite" data-level="neutral">
+            <h3 id="result-title"></h3>
+            <p></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-emergency" id="emergency" aria-labelledby="emergency-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow eyebrow-alert">Central de emergência e denúncia</p>
+          <h2 id="emergency-title">Viu fogo ou crime ambiental? Aja agora.</h2>
+          <p class="section-intro">Em caso de risco à vida, ligue primeiro para o Corpo de Bombeiros. Informe o local, pontos de referência e se há pessoas ou casas por perto.</p>
+        </header>
+
+        <div class="contact-grid">
+          <article class="contact-card" data-reveal>
+            <h3>Corpo de Bombeiros</h3>
+            <p class="contact-number">193</p>
+            <p class="contact-note">Incêndios e situações de risco imediato.</p>
+            <div class="contact-actions">
+              <a class="btn btn-alert" href="tel:193">Ligar 193</a>
+              <button class="btn btn-ghost" type="button" data-copy="193">Copiar número</button>
+            </div>
+          </article>
+
+          <article class="contact-card" data-reveal>
+            <h3>Defesa Civil</h3>
+            <p class="contact-number">199</p>
+            <p class="contact-note">Alertas, desastres e apoio à população.</p>
+            <div class="contact-actions">
+              <a class="btn btn-alert" href="tel:199">Ligar 199</a>
+              <button class="btn btn-ghost" type="button" data-copy="199">Copiar número</button>
+            </div>
+          </article>
+
+          <article class="contact-card" data-reveal>
+            <h3>IBAMA, Linha Verde</h3>
+            <p class="contact-number">0800 061 8080</p>
+            <p class="contact-note">Denúncias de crimes ambientais. Ligação gratuita.</p>
+            <div class="contact-actions">
+              <a class="btn btn-alert" href="tel:08000618080">Ligar agora</a>
+              <button class="btn btn-ghost" type="button" data-copy="0800 061 8080">Copiar número</button>
+            </div>
+          </article>
+
+          <article class="contact-card" data-reveal>
+            <h3>SEMARH-PI</h3>
+            <p class="contact-number contact-number-text">Secretaria de Meio Ambiente</p>
+            <p class="contact-note">Órgão estadual responsável por licenças e denúncias ambientais. Consulte o canal oficial atualizado.</p>
+            <div class="contact-actions">
+              <a class="btn btn-ghost" href="https://www.semarh.pi.gov.br" target="_blank" rel="noopener noreferrer">Abrir site oficial</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Piauí sem Fogo</strong> é um projeto educativo de conscientização, sem vínculo com órgãos públicos.</p>
+      <p class="footer-notice">Aviso de utilidade pública: em emergência, ligue 193. Confirme sempre os telefones nos canais oficiais.</p>
+      <p class="footer-credit">Feito por <strong>luisdmoura</strong></p>
+    </div>
+  </footer>
+</body>
+</html>
