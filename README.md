@@ -29,4 +29,4 @@ HTML5 semântico, CSS moderno (variáveis, Grid, Flexbox) e JavaScript puro, sem
 
 ## Autor
 
-Feito por luisdmoura.
+Feito por LuisMouraCode.
