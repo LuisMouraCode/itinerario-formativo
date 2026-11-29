@@ -6,6 +6,10 @@ Site informativo e interativo sobre prevenção de queimadas no Piauí: impactos
 
 Projeto educativo, sem vínculo com órgãos públicos.
 
+## Acessar Site 
+
+[Site](https://luismouracode.github.io/itinerario-formativo/)
+
 ## Como abrir
 
 Abra o arquivo `index.html` no navegador. Não precisa instalar nada.
