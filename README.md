@@ -1,6 +1,6 @@
 # Piauí sem Fogo
 
-![(assets/img/preview.png)]
+![Captura de tela do site Piauí sem Fogo](assets/img/preview.png)
 
 Site informativo e interativo sobre prevenção de queimadas no Piauí: impactos locais, guia prático (urbano e rural), checklist de hábitos e central de emergência e denúncia.
 
