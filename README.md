@@ -8,7 +8,7 @@ Projeto educativo, sem vínculo com órgãos públicos.
 
 ## Acessar Site 
 
-[Site](https://luismouracode.github.io/itinerario-formativo/)
+[Piauí sem Fogo](https://luismouracode.github.io/itinerario-formativo/)
 
 ## Como abrir
 
